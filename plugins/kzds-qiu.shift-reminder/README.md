@@ -18,4 +18,6 @@
 
 默认启用中国节假日和调休补班，依据国务院办公厅发布的 [2026 年](https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568275.html)和 [2027 年](https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml)安排。其他年份按每周工作日及个人调整计算。
 
+本插件采用 [MIT 许可](LICENSE)。
+
 「撤销下班」图标改编自 [Iconoir Undo](https://github.com/iconoir-icons/iconoir/blob/main/icons/regular/undo.svg)，版权归 Luca Burgio 所有。图标遵循 [MIT 许可](https://github.com/iconoir-icons/iconoir/blob/main/LICENSE)，完整声明见 main.js 末尾。

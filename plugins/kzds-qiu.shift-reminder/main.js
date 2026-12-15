@@ -1602,10 +1602,12 @@ function refresh(input) {
 const action = refresh;
 
 /*
-Iconoir Undo icon only (adapted to the island canvas)
-https://github.com/iconoir-icons/iconoir/blob/main/icons/regular/undo.svg
 MIT License
 
+Copyright (c) 2026 KZDS-QIU
+
+Iconoir Undo icon (adapted for the island canvas)
+https://github.com/iconoir-icons/iconoir/blob/main/icons/regular/undo.svg
 Copyright (c) 2021 Luca Burgio
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
